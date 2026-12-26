@@ -46,7 +46,8 @@ Download the latest Linux `.deb` package from the [Splunk Enterprise Free Trial 
     # Verify Splunk Web (8000) and Management (8089) listeners are active
     ss -tulpn | grep -E "8000|8089"
 
-> 📸 **Screenshot 1 — Splunk Service & Port Verification:** Capture the Kali terminal showing `/opt/splunk/bin/splunk start` completing and `ss -tulpn` confirming TCP ports `8000` and `8089` are listening.
+<img width="1724" height="869" alt="image" src="https://github.com/user-attachments/assets/3825ebdd-1962-4ade-8f73-e1ae55bbdd28" />
+
 
 ---
 
@@ -70,7 +71,8 @@ Next, install the official [Splunk Add-on for Sysmon](https://splunkbase.splunk.
 2. Open **Splunk Web** at `http://192.168.56.101:8000` and log in as `admin`.
 3. Navigate to **Apps (gear icon) → Install app from file**, upload the `.tgz` file, and restart Splunk when prompted.
 
-> 📸 **Screenshot 2 — Splunk Indexes & Sysmon Add-on:** Capture the Splunk Web **Settings → Indexes** view (or **Manage Apps** screen) showing the `windows` and `sysmon` indexes and the installed **Splunk Add-on for Sysmon**.
+<img width="1719" height="968" alt="image" src="https://github.com/user-attachments/assets/11e16b5f-b396-4845-a987-51e37630b19a" />
+
 
 ---
 
@@ -111,7 +113,8 @@ Download the 64-bit Windows `.msi` installer for **Splunk Universal Forwarder** 
     Get-NetTCPConnection -RemoteAddress 192.168.56.101 -RemotePort 9997 -ErrorAction SilentlyContinue |
         Select-Object LocalAddress, LocalPort, RemoteAddress, RemotePort, State
 
-> 📸 **Screenshot 3 — Universal Forwarder Active Connection:** Capture the `Win-DC01` PowerShell terminal confirming `SplunkForwarder` is `Running` with an `Established` TCP connection to `192.168.56.101:9997`.
+<img width="1482" height="795" alt="image" src="https://github.com/user-attachments/assets/77d2560c-87b7-46ff-a25f-0321eedc0132" />
+
 
 ---
 
