@@ -139,7 +139,8 @@ Open **Splunk Web** (`http://192.168.56.101:8000`) → **Search & Reporting**, s
     | table _time, host, User, Image, CommandLine, ParentImage
     | head 10
 
-> 📸 **Screenshot 4 — Splunk Search Ingestion Validation:** Capture the Splunk Search results showing live `windows` and `sysmon` events arriving from `Win-DC01` with extracted `Image`, `CommandLine`, and `ParentImage` fields.
+<img width="1745" height="1039" alt="image" src="https://github.com/user-attachments/assets/67a0de8c-7ece-4aff-a8e3-4e3e2750d8d4" />
+
 
 ---
 
