@@ -45,7 +45,11 @@ Open **Splunk Web** (`http://192.168.56.101:8000`) → **Search & Reporting**, s
     | sort - count
     | head 15
 
-> 📸 **Screenshot 1 — Sysmon Event Distribution & Process Hierarchy:** Capture the Splunk Search statistics table showing `EventCode` counts and `ParentImage` → `Image` relationships on `DC-Company`.
+<img width="1707" height="1117" alt="image" src="https://github.com/user-attachments/assets/6b4b7847-7833-457a-976e-11e99c26a9c6" />
+
+<img width="1681" height="1027" alt="image" src="https://github.com/user-attachments/assets/c21d650a-de57-4470-bbed-a452eda1c545" />
+
+
 
 ---
 
@@ -64,7 +68,8 @@ When investigating suspicious command lines, SOC analysts frequently extract sho
     | stats count values(CommandLine) as sample_commands by risk_flag, user=User, parent_name, process_name
     | sort risk_flag, - count
 
-> 📸 **Screenshot 2 — Inline `rex` Extraction & Risk Flagging:** Capture the Splunk table displaying extracted `parent_name`, `process_name`, and calculated `risk_flag` categories.
+<img width="1715" height="1045" alt="image" src="https://github.com/user-attachments/assets/3a07c41d-4c3d-4b83-a9e8-c6585f17d4d6" />
+
 
 ---
 
@@ -94,7 +99,8 @@ Upload the lookup table into Splunk Web:
 2. Set **Destination app** to `search`, upload `~/splunk-lab/baseline_processes.csv`, and name the destination filename `baseline_processes.csv`.
 3. Navigate to **Settings → Lookups → Lookup definitions → Add new**, name it `baseline_processes`, set **Type** to `File-based`, and select `baseline_processes.csv`.
 
-> 📸 **Screenshot 3 — Splunk Lookup Table Definition:** Capture the Splunk Web **Lookup definitions** screen showing `baseline_processes` configured under the `search` app.
+<img width="1710" height="866" alt="Screenshot 2026-12-30 211405" src="https://github.com/user-attachments/assets/bec43de3-c886-40c3-b621-236e8747bd7b" />
+
 
 ---
 
@@ -116,7 +122,8 @@ Now return to **Splunk Web** → **Search & Reporting** (over **Last 15 minutes*
     | table _time, User, parent_name, process_name, CommandLine
     | sort - _time
 
-> 📸 **Screenshot 4 — Noise-Filtered Threat Hunt View:** Capture the Splunk Search results showing routine `splunkd.exe` / `svchost.exe` background telemetry stripped away and your interactive `whoami.exe`, `net.exe`, and `nltest.exe` commands clearly isolated at the top.
+<img width="1706" height="1039" alt="image" src="https://github.com/user-attachments/assets/906adf5f-68c3-4f8f-b4cb-d9e91f1829ef" />
+
 
 ---
 
