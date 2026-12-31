@@ -49,9 +49,11 @@ index=sysmon host="DC-Company" EventCode=1
 | head 15
 ```
 
-<img width="1707" height="1117" alt="image" src="https://github.com" />
+<img width="1707" height="1117" alt="image" src="https://github.com/user-attachments/assets/f7c994e4-dabd-4e91-92ed-9b36d3641e21" />
 
-<img width="1681" height="1027" alt="image" src="https://github.com" />
+
+<img width="1681" height="1027" alt="Screenshot 2026-12-30 205133" src="https://github.com/user-attachments/assets/81823ca9-03cf-4a22-adc5-4a5e55e64660" />
+
 
 ---
 
@@ -73,7 +75,8 @@ index=sysmon host="DC-Company" EventCode=1
 | sort risk_flag, - count
 ```
 
-<img width="1715" height="1045" alt="image" src="https://github.com" />
+<img width="1715" height="1045" alt="image" src="https://github.com/user-attachments/assets/f733c36e-499b-48d8-8f25-a78c159ef15c" />
+
 
 ---
 
@@ -112,7 +115,8 @@ Register the lookup table and definition in Splunk:
 | inputlookup baseline_processes
 ```
 
-<img width="1710" height="866" alt="Screenshot 2026-12-30 211405" src="https://github.com" />
+<img width="1710" height="866" alt="Screenshot 2026-12-30 211405" src="https://github.com/user-attachments/assets/c93347b3-6079-414f-a7fc-4f557681b7bb" />
+
 
 ---
 
@@ -138,7 +142,8 @@ index=sysmon host="DC-Company" EventCode=1
 | sort - _time
 ```
 
-<img width="1706" height="1039" alt="image" src="https://github.com" />
+<img width="1706" height="1039" alt="Screenshot 2026-12-30 211803" src="https://github.com/user-attachments/assets/0f250fc8-0294-4424-8b15-7b87c72888f5" />
+
 
 ---
 
